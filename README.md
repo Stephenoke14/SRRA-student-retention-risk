@@ -1,9 +1,7 @@
-# Predicting Student Dropout Risk Using Machine Learning
+# Machine Learning Approaches for Student Retention Risk Assessment
 
-**Author:** Oke Stephen  
-**Institution:** Ulster University  
-**Module:** COM748 — Masters Research Project  
-**Year:** 2024–2025  
+
+**Author:** Oke Eyitayo Stephen  
 
 ---
 
@@ -59,7 +57,7 @@ dropout-risk-prediction/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/<your-username>/dropout-risk-prediction.git
+git clone https://github.com/Stephenoke14/SRRA-student-retention-risk.git
 cd dropout-risk-prediction
 ```
 
@@ -146,4 +144,4 @@ This project is released under the MIT License. The datasets are subject to thei
 
 If referencing this work:
 
-> Oke, S. (2025). *Predicting Student Dropout Risk Using Machine Learning*. Masters Research Project, COM748, Ulster University.
+> Oke, S. (2026). *Machine Learning Approaches for Student Retention Risk Assessment*.
