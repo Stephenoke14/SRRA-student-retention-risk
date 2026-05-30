@@ -1,0 +1,4 @@
+Model,CV F1 (mean±std),Test Accuracy,Test Precision,Test Recall,Test F1,Test ROC-AUC
+Logistic Regression,0.8638±0.0156,0.8633,0.7942,0.7746,0.7843,0.9207
+Decision Tree,0.8454±0.0120,0.8508,0.7857,0.7359,0.7600,0.8978
+Random Forest,0.8783±0.0102,0.8825,0.8237,0.8063,0.8149,0.9273

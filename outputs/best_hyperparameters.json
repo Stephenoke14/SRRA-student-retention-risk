@@ -1,0 +1,28 @@
+{
+  "Logistic Regression": {
+    "C": 1,
+    "penalty": "l1",
+    "solver": "liblinear"
+  },
+  "Decision Tree": {
+    "min_samples_leaf": 10,
+    "max_features": null,
+    "max_depth": null,
+    "criterion": "gini"
+  },
+  "Random Forest": {
+    "n_estimators": 100,
+    "min_samples_leaf": 5,
+    "max_features": "sqrt",
+    "max_depth": 15,
+    "bootstrap": false
+  },
+  "XGBoost": {
+    "subsample": 1.0,
+    "n_estimators": 300,
+    "min_child_weight": 1,
+    "max_depth": 6,
+    "learning_rate": 0.2,
+    "colsample_bytree": 0.8
+  }
+}
