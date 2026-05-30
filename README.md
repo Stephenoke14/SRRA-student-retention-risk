@@ -7,7 +7,9 @@
 
 ## Overview
 
-This project investigates student dropout risk prediction using four machine learning algorithms applied to two independent educational datasets. A four-phase Python pipeline performs exploratory data analysis, baseline modelling, advanced analysis with hyperparameter tuning, and cross-dataset validation to assess generalisation.
+This project presents a comparative machine learning study for student retention risk assessment, evaluating four classification algorithms across two independent real-world educational datasets. A modular four-phase Python pipeline covers exploratory data analysis, baseline modelling, advanced analysis with hyperparameter tuning and explainability, and cross-institutional validation to assess how well models generalise beyond their training context.
+
+The study applies SHAP-based explainability to surface the key academic and socioeconomic drivers of withdrawal risk, conducts a demographic fairness audit across student subgroups, and uses statistical significance testing to validate performance differences between models. Cross-dataset evaluation on the Open University Learning Analytics Dataset (OULAD) tests the transferability of models trained on the UCI Student Dropout dataset; providing insight into generalisation across different institutions, countries, and feature spaces.
 
 **Key Finding:** A consistent 4/4 model ranking (Random Forest > XGBoost > Logistic Regression > Decision Tree) was observed across both independent datasets, with Random Forest achieving the strongest performance on the UCI dataset (F1: 0.817, ROC-AUC: 0.931).
 
